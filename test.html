@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css" />
+        
+    </head>
+    <body>
+        <div style="height: 100vh">
+            <div id="nav">
+                <div>
+                    <img src="assets/logo.png" alt="logo" />
+                    <input type="text" id="search-input" placeholder="Search" />
+                </div>
+                <div id="nav-links">
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Signup</a>
+                    <a href="#">Login</a>
+                </div>
+            </div>
+            <div id="content" style="display: flex; justify-content: center; height: 100%">
+                <div style="border-right: 1px solid;  padding: 10px">
+                    <div>Total Items: <span id="total-item-count">0</span></div>
+                </div>
+                <div style=" padding: 10px">
+                    <div id="item-list" class="item-list"></div>
+                </div>
+                <div style="border-left: 1px solid;  padding: 10px">
+                    <div>Added Items: <span id="added-item-count">0</span></div>
+                    <div style="margin-bottom: 10px">Item List:</div>
+
+                    <div id="added-item-list"></div>
+                    <div style="margin-top: 10px">
+                    Total Price: 
+                    <span id="total-price"></span>
+                </div>
+                </div>
+                
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

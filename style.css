@@ -1,0 +1,81 @@
+
+
+
+body
+{
+    background-color: white;
+    font-family:'Courier New', Courier, monospace
+}
+
+div#nav
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background:rgb(248, 248, 248);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+}
+
+.item
+{
+    display:flex;
+    flex-direction: column;
+    
+    padding: 10px;
+    background: rgb(224, 224, 224);
+    border-radius: 10px;
+    margin: 10px;
+    align-items: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+    
+}
+
+.item-list
+{
+
+    width: 85vb;
+    display: flex;
+    flex-wrap: wrap;;
+}
+
+.item-info
+{
+    display:flex;
+    justify-content: space-between;
+    
+    
+    border-radius: 10px;
+    padding: 3px;
+    width: 200px;
+    margin: 2px;
+    
+}
+.item-image
+{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+
+}
+.item-button
+{
+    
+    margin: 2px;
+    width: 200px;
+    padding: 3px;
+    border-radius: 10px;
+    background-color: rgb(185, 255, 127);
+    color: black;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.added-item
+{
+    
+    display: flex;
+    justify-content: space-between;
+
+}
